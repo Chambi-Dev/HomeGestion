@@ -23,7 +23,7 @@
             android:id="@+id/editText"/>
     <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/User"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox"
             android:layout_width="320dp"
             android:layout_height="wrap_content"
             app:layout_constraintTop_toBottomOf="@+id/textView3"
@@ -37,19 +37,19 @@
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
             app:boxCornerRadiusBottomEnd="16dp"
-            app:passwordToggleTint="@color/black">
+            >
 
         <com.google.android.material.textfield.TextInputEditText
                 android:id="@+id/etUser"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:inputType="text"
+                android:inputType="textEmailAddress"
                 android:textSize="14sp"
                 android:hint="@string/txt_usuario" />
     </com.google.android.material.textfield.TextInputLayout>
     <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/Pass"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox"
             android:layout_width="320dp"
             android:layout_height="wrap_content"
             app:layout_constraintTop_toBottomOf="@+id/textView4"

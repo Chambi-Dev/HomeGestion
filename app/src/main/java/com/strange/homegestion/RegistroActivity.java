@@ -34,13 +34,25 @@ public class RegistroActivity extends AppCompatActivity {
         btnRegistrar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+
+                tilNuevoUsuario.setErrorEnabled(false);
+                tilNuevaPassword.setErrorEnabled(false);
+                tilConfirmarPassword.setErrorEnabled(false);
+
                 String usuario = tilNuevoUsuario.getEditText() != null ? tilNuevoUsuario.getEditText().getText().toString() : "";
                 String password = tilNuevaPassword.getEditText() != null ? tilNuevaPassword.getEditText().getText().toString() : "";
                 String confirmar = tilConfirmarPassword.getEditText() != null ? tilConfirmarPassword.getEditText().getText().toString() : "";
 
+                boolean error = false;
+
                 //validad que no este vacios
                 if (usuario.isEmpty() || password.isEmpty()||confirmar.isEmpty()){
-                    Toast.makeText(RegistroActivity.this, "Ingrese todos los campos", Toast.LENGTH_SHORT).show();
+                    tilNuevoUsuario.setError("Usuario requerido");
+                    tilNuevaPassword.setError("Contraseña requerida");
+                    tilConfirmarPassword.setError("Confirmar contraseña requerida");
+                    error = true;
+                }
+                if (error) {
                     return;
                 }
 
@@ -67,6 +79,7 @@ public class RegistroActivity extends AppCompatActivity {
 
             });
 
+        //cuando tengo una cuenta, me lleva al login
         tvYaTengoCuenta.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {

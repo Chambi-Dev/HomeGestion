@@ -11,8 +11,8 @@
     <string name="lbl_usuario">Usuario</string>
     <string name="txt_usuario">Ingresar Usuario</string>
 
-    <string name="lbl_password">Password</string>
-    <string name="txt_password">Ingresar Password</string>
+    <string name="lbl_password">Contraseña</string>
+    <string name="txt_password">Ingresar Contraseña</string>
 
     <string name="btn_ingresar">Ingresar</string>
     <string name="lbl_crear_cuenta">No tienes cuenta? Registrate</string>

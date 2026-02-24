@@ -42,7 +42,7 @@
 
     <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/RNombreUsuario"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox"
             android:layout_width="320dp"
             android:layout_height="wrap_content"
             app:boxBackgroundColor="#FFFFFF"
@@ -52,7 +52,6 @@
             app:boxCornerRadiusTopEnd="16dp"
             app:boxCornerRadiusBottomStart="16dp"
             app:boxCornerRadiusBottomEnd="16dp"
-            app:passwordToggleTint="@color/black"
             app:layout_constraintTop_toBottomOf="@+id/textView7"
             app:layout_constraintStart_toStartOf="@+id/guideline4"
             app:layout_constraintEnd_toStartOf="@+id/guideline3" android:layout_marginTop="4dp"
@@ -62,7 +61,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:textSize="14sp"
-                android:inputType="text"
+                android:inputType="textEmailAddress"
                 android:hint="@string/txt_nombre_usuario"/>
     </com.google.android.material.textfield.TextInputLayout>
 
@@ -79,7 +78,7 @@
             app:layout_constraintHorizontal_bias="0.076" app:layout_constraintTop_toBottomOf="@+id/RNombreUsuario"/>
     <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/RNuevaPass"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox"
             android:layout_width="320dp"
             android:layout_height="wrap_content"
             app:boxBackgroundColor="#FFFFFF"
@@ -117,7 +116,7 @@
             app:layout_constraintHorizontal_bias="0.114" app:layout_constraintTop_toBottomOf="@+id/RNuevaPass"/>
     <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/RConfirmarPass"
-            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox"
             android:layout_width="320dp"
             android:layout_height="wrap_content"
             app:boxBackgroundColor="#FFFFFF"
